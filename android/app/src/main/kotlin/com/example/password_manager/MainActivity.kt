@@ -1,4 +1,4 @@
-package com.example.password_manager
+package app.secure_password_manager
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 

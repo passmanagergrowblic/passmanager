@@ -26,7 +26,10 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        return ios;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for ios - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
@@ -51,19 +54,9 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyDmaI6b0zayjIO7SijpqVltuNIVax30ck4',
-    appId: '1:764915015713:android:6c4f8606aad2f1f0e08360',
+    appId: '1:764915015713:android:0004e72aa2bf3c28e08360',
     messagingSenderId: '764915015713',
     projectId: 'password-manager-a4857',
     storageBucket: 'password-manager-a4857.firebasestorage.app',
   );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyD_kjLV5PopFNnTaIa5gr_Klt7qBayQA1o',
-    appId: '1:764915015713:ios:0bcdb8c756cb0745e08360',
-    messagingSenderId: '764915015713',
-    projectId: 'password-manager-a4857',
-    storageBucket: 'password-manager-a4857.firebasestorage.app',
-    iosBundleId: 'com.example.passwordManager',
-  );
-
 }

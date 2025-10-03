@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:764915015713:android:6c4f8606aad2f1f0e08360",
+        "mobilesdk_app_id": "1:764915015713:android:0004e72aa2bf3c28e08360",
         "android_client_info": {
-          "package_name": "com.example.password_manager"
+          "package_name": "app.secure_password_manager"
         }
       },
       "oauth_client": [],

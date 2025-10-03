@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
-import 'package:password_manager/models/password_model.dart';
 import 'package:password_manager/state/auth_bloc/auth_bloc.dart'
     hide AuthSuccessState;
 import 'package:password_manager/state/firestore_bloc/firestore_bloc_dart_bloc.dart';
